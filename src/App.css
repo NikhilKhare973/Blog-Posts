@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  padding: 20px;
+  text-align: center;
+}
+
+.post-item img {
+  margin: auto;
+  width: 50%;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.pagination-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pagination-buttons button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.pagination-buttons button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

@@ -1,0 +1,10 @@
+cd react-test
+
+npm install
+
+start server -- npm run dev --- http://localhost:5173/
+
+npm install @reduxjs/toolkit react-redux axios
+
+Task: Create a React-based web application to show a list of posts.
+
